@@ -1,0 +1,501 @@
+ID_Transacao,Data_Compra,ID_Cliente,Categoria_Produto,Valor_Total,Metodo_Pagamento,Status_Entrega,Avaliacao_Produto,Cidade,Desconto_Aplicado
+1,2024-01-01 00:00:00,CLI202,Casa e Decoração,4182.9,Cartão de Crédito,Entregue,5,São Paulo,False
+2,2024-01-01 00:06:00,CLI370,Alimentos,4922.79,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+3,2024-01-01 00:12:00,CLI206,Eletrônicos,2652.17,Pix,Entregue,4,Rio de Janeiro,False
+4,2024-01-01 00:18:00,CLI171,Eletrônicos,899.81,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+5,2024-01-01 00:24:00,CLI288,Casa e Decoração,1397.92,Cartão de Crédito,Em Trânsito,4,Belo Horizonte,False
+6,2024-01-01 00:30:00,CLI120,Eletrônicos,141.03,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+7,2024-01-01 00:36:00,CLI202,Casa e Decoração,4575.78,Pix,Em Trânsito,4,Salvador,False
+8,2024-01-01 00:42:00,CLI221,Casa e Decoração,632.87,Cartão de Crédito,Entregue,5,São Paulo,False
+9,2024-01-01 00:48:00,CLI314,Eletrônicos,2903.76,Pix,Entregue,3,São Paulo,False
+10,2024-01-01 00:54:00,CLI187,Eletrônicos,1406.57,Boleto,Entregue,5,Belo Horizonte,False
+11,2024-01-01 01:00:00,CLI199,Beleza,2793.18,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+12,2024-01-01 01:06:00,CLI251,Moda,3274.53,Pix,Entregue,5,Salvador,False
+13,2024-01-01 01:12:00,CLI230,Moda,4157.22,Cartão de Crédito,Entregue,5,São Paulo,False
+14,2024-01-01 01:18:00,CLI249,Casa e Decoração,1071.79,Pix,Entregue,4,São Paulo,False
+15,2024-01-01 01:24:00,CLI357,Beleza,104.43,Cartão de Crédito,Entregue,4,Curitiba,False
+16,2024-01-01 01:30:00,CLI393,Beleza,727.58,Pix,Entregue,4,Curitiba,False
+17,2024-01-01 01:36:00,CLI291,Casa e Decoração,4505.09,Pix,Entregue,3,São Paulo,False
+18,2024-01-01 01:42:00,CLI376,Moda,4375.76,Boleto,Entregue,2,Belo Horizonte,False
+19,2024-01-01 01:48:00,CLI260,Eletrônicos,3007.19,Pix,Entregue,4,Porto Alegre,True
+20,2024-01-01 01:54:00,CLI121,Casa e Decoração,3022.56,Cartão de Crédito,Entregue,4,Porto Alegre,False
+21,2024-01-01 02:00:00,CLI352,Alimentos,3341.93,Pix,Entregue,5,Salvador,False
+22,2024-01-01 02:06:00,CLI335,Moda,918.09,Pix,Entregue,5,São Paulo,False
+23,2024-01-01 02:12:00,CLI148,Beleza,4576.34,Cartão de Crédito,Entregue,4,São Paulo,False
+24,2024-01-01 02:18:00,CLI158,Eletrônicos,2122.91,Cartão de Crédito,Cancelado,5,São Paulo,False
+25,2024-01-01 02:24:00,CLI269,Moda,1946.54,Boleto,Em Trânsito,3,Belo Horizonte,False
+26,2024-01-01 02:30:00,CLI287,Eletrônicos,2618.64,Pix,Entregue,4,Curitiba,True
+27,2024-01-01 02:36:00,CLI370,Moda,282.48,Pix,Entregue,5,São Paulo,False
+28,2024-01-01 02:42:00,CLI289,Eletrônicos,873.1,Cartão de Crédito,Entregue,4,São Paulo,False
+29,2024-01-01 02:48:00,CLI274,Eletrônicos,3703.27,Pix,Entregue,4,Rio de Janeiro,True
+30,2024-01-01 02:54:00,CLI150,Eletrônicos,459.85,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+31,2024-01-01 03:00:00,CLI154,Alimentos,3035.6,Pix,Entregue,5,Salvador,False
+32,2024-01-01 03:06:00,CLI343,Casa e Decoração,1264.48,Cartão de Crédito,Em Trânsito,5,São Paulo,True
+33,2024-01-01 03:12:00,CLI230,Alimentos,1977.01,Pix,Entregue,5,Rio de Janeiro,False
+34,2024-01-01 03:18:00,CLI234,Beleza,1479.03,Boleto,Entregue,5,Porto Alegre,True
+35,2024-01-01 03:24:00,CLI120,Moda,1810.58,Cartão de Crédito,Entregue,4,Salvador,False
+36,2024-01-01 03:30:00,CLI266,Moda,3609.28,Boleto,Entregue,4,São Paulo,False
+37,2024-01-01 03:36:00,CLI373,Beleza,1520.75,Cartão de Crédito,Entregue,1,São Paulo,False
+38,2024-01-01 03:42:00,CLI188,Eletrônicos,2853.7,Pix,Entregue,4,Rio de Janeiro,False
+39,2024-01-01 03:48:00,CLI113,Beleza,2406.45,Pix,Entregue,5,Belo Horizonte,False
+40,2024-01-01 03:54:00,CLI341,Eletrônicos,3335.17,Cartão de Crédito,Entregue,4,São Paulo,False
+41,2024-01-01 04:00:00,CLI364,Beleza,4687.31,Pix,Em Trânsito,5,Porto Alegre,False
+42,2024-01-01 04:06:00,CLI152,Eletrônicos,3676.23,Pix,Entregue,5,São Paulo,False
+43,2024-01-01 04:12:00,CLI191,Beleza,1113.95,Cartão de Crédito,Entregue,5,Porto Alegre,False
+44,2024-01-01 04:18:00,CLI363,Moda,204.36,Cartão de Crédito,Entregue,5,Salvador,True
+45,2024-01-01 04:24:00,CLI134,Beleza,1348.21,Pix,Em Trânsito,5,Salvador,False
+46,2024-01-01 04:30:00,CLI305,Eletrônicos,2995.64,Pix,Entregue,3,Curitiba,True
+47,2024-01-01 04:36:00,CLI180,Alimentos,304.56,Pix,Entregue,5,Curitiba,False
+48,2024-01-01 04:42:00,CLI149,Beleza,2507.01,Pix,Em Trânsito,3,Porto Alegre,False
+49,2024-01-01 04:48:00,CLI101,Moda,3004.37,Cartão de Crédito,Em Trânsito,5,Belo Horizonte,False
+50,2024-01-01 04:54:00,CLI153,Alimentos,1704.51,Pix,Entregue,4,São Paulo,False
+51,2024-01-01 05:00:00,CLI205,Alimentos,3866.02,Cartão de Crédito,Em Trânsito,5,São Paulo,False
+52,2024-01-01 05:06:00,CLI359,Moda,577.66,Cartão de Crédito,Entregue,5,Curitiba,True
+53,2024-01-01 05:12:00,CLI290,Alimentos,421.93,Cartão de Crédito,Entregue,3,Porto Alegre,False
+54,2024-01-01 05:18:00,CLI317,Alimentos,3654.53,Cartão de Crédito,Entregue,4,São Paulo,False
+55,2024-01-01 05:24:00,CLI143,Beleza,2502.68,Cartão de Crédito,Entregue,5,São Paulo,False
+56,2024-01-01 05:30:00,CLI261,Eletrônicos,3457.59,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+57,2024-01-01 05:36:00,CLI301,Moda,2202.4,Pix,Entregue,5,Rio de Janeiro,False
+58,2024-01-01 05:42:00,CLI369,Beleza,1269.69,Cartão de Crédito,Entregue,5,Curitiba,False
+59,2024-01-01 05:48:00,CLI370,Beleza,4104.56,Cartão de Crédito,Entregue,4,Curitiba,False
+60,2024-01-01 05:54:00,CLI314,Moda,4007.11,Cartão de Crédito,Entregue,4,Rio de Janeiro,True
+61,2024-01-01 06:00:00,CLI351,Alimentos,3488.75,Cartão de Crédito,Entregue,4,São Paulo,True
+62,2024-01-01 06:06:00,CLI289,Moda,1397.12,Cartão de Crédito,Entregue,5,Belo Horizonte,True
+63,2024-01-01 06:12:00,CLI395,Eletrônicos,2971.64,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+64,2024-01-01 06:18:00,CLI312,Moda,1836.82,Pix,Entregue,5,Curitiba,False
+65,2024-01-01 06:24:00,CLI307,Moda,503.33,Pix,Entregue,4,Belo Horizonte,False
+66,2024-01-01 06:30:00,CLI336,Alimentos,4590.7,Pix,Cancelado,5,Salvador,False
+67,2024-01-01 06:36:00,CLI152,Eletrônicos,727.25,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+68,2024-01-01 06:42:00,CLI379,Beleza,4753.67,Cartão de Crédito,Entregue,5,São Paulo,False
+69,2024-01-01 06:48:00,CLI316,Beleza,2257.73,Pix,Entregue,4,Salvador,False
+70,2024-01-01 06:54:00,CLI351,Alimentos,966.41,Cartão de Crédito,Entregue,5,Rio de Janeiro,True
+71,2024-01-01 07:00:00,CLI287,Moda,2732.41,Cartão de Crédito,Entregue,5,Porto Alegre,False
+72,2024-01-01 07:06:00,CLI140,Moda,4371.08,Cartão de Crédito,Em Trânsito,5,Curitiba,False
+73,2024-01-01 07:12:00,CLI256,Casa e Decoração,3674.51,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+74,2024-01-01 07:18:00,CLI114,Alimentos,4042.48,Cartão de Crédito,Entregue,4,Porto Alegre,False
+75,2024-01-01 07:24:00,CLI164,Eletrônicos,3310.98,Cartão de Crédito,Entregue,3,Belo Horizonte,False
+76,2024-01-01 07:30:00,CLI108,Beleza,3476.77,Cartão de Crédito,Entregue,5,Salvador,False
+77,2024-01-01 07:36:00,CLI228,Casa e Decoração,4253.52,Cartão de Crédito,Entregue,4,São Paulo,True
+78,2024-01-01 07:42:00,CLI235,Beleza,1285.86,Pix,Entregue,5,São Paulo,False
+79,2024-01-01 07:48:00,CLI162,Casa e Decoração,2472.65,Pix,Entregue,5,São Paulo,False
+80,2024-01-01 07:54:00,CLI238,Alimentos,1144.99,Pix,Entregue,2,Belo Horizonte,False
+81,2024-01-01 08:00:00,CLI180,Moda,4938.96,Pix,Entregue,5,Porto Alegre,False
+82,2024-01-01 08:06:00,CLI262,Beleza,4723.09,Boleto,Em Trânsito,4,São Paulo,False
+83,2024-01-01 08:12:00,CLI388,Beleza,245.16,Cartão de Crédito,Entregue,5,Porto Alegre,False
+84,2024-01-01 08:18:00,CLI360,Eletrônicos,3542.6,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+85,2024-01-01 08:24:00,CLI330,Eletrônicos,4629.98,Cartão de Crédito,Entregue,5,Salvador,False
+86,2024-01-01 08:30:00,CLI140,Moda,943.85,Pix,Entregue,1,Porto Alegre,False
+87,2024-01-01 08:36:00,CLI127,Casa e Decoração,2861.33,Pix,Em Trânsito,4,Salvador,False
+88,2024-01-01 08:42:00,CLI234,Beleza,4581.67,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+89,2024-01-01 08:48:00,CLI300,Eletrônicos,218.03,Boleto,Entregue,5,Belo Horizonte,False
+90,2024-01-01 08:54:00,CLI367,Alimentos,3502.23,Cartão de Crédito,Cancelado,5,Curitiba,True
+91,2024-01-01 09:00:00,CLI132,Moda,1521.88,Boleto,Entregue,3,Belo Horizonte,False
+92,2024-01-01 09:06:00,CLI147,Beleza,4625.76,Cartão de Crédito,Em Trânsito,4,Belo Horizonte,False
+93,2024-01-01 09:12:00,CLI161,Casa e Decoração,4856.74,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+94,2024-01-01 09:18:00,CLI315,Casa e Decoração,4724.12,Cartão de Crédito,Entregue,5,São Paulo,False
+95,2024-01-01 09:24:00,CLI392,Moda,2397.36,Cartão de Crédito,Entregue,4,Curitiba,False
+96,2024-01-01 09:30:00,CLI198,Moda,4317.11,Cartão de Crédito,Entregue,4,Curitiba,False
+97,2024-01-01 09:36:00,CLI271,Moda,4230.52,Cartão de Crédito,Cancelado,5,Curitiba,False
+98,2024-01-01 09:42:00,CLI313,Eletrônicos,1629.55,Pix,Entregue,1,Rio de Janeiro,True
+99,2024-01-01 09:48:00,CLI134,Beleza,4153.13,Cartão de Crédito,Entregue,5,Salvador,False
+100,2024-01-01 09:54:00,CLI326,Casa e Decoração,233.19,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+101,2024-01-01 10:00:00,CLI200,Beleza,3001.54,Pix,Entregue,5,São Paulo,False
+102,2024-01-01 10:06:00,CLI230,Beleza,1188.54,Pix,Entregue,4,Porto Alegre,False
+103,2024-01-01 10:12:00,CLI356,Alimentos,646.81,Cartão de Crédito,Cancelado,1,Salvador,False
+104,2024-01-01 10:18:00,CLI104,Casa e Decoração,430.92,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+105,2024-01-01 10:24:00,CLI317,Beleza,3496.63,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+106,2024-01-01 10:30:00,CLI354,Casa e Decoração,1732.38,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+107,2024-01-01 10:36:00,CLI382,Eletrônicos,3637.6,Pix,Entregue,3,Belo Horizonte,False
+108,2024-01-01 10:42:00,CLI306,Moda,373.51,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+109,2024-01-01 10:48:00,CLI114,Eletrônicos,1610.69,Cartão de Crédito,Entregue,5,Curitiba,False
+110,2024-01-01 10:54:00,CLI141,Beleza,2720.48,Pix,Em Trânsito,5,Curitiba,False
+111,2024-01-01 11:00:00,CLI278,Alimentos,3964.08,Cartão de Crédito,Entregue,5,São Paulo,False
+112,2024-01-01 11:06:00,CLI162,Eletrônicos,1627.82,Cartão de Crédito,Entregue,5,São Paulo,False
+113,2024-01-01 11:12:00,CLI330,Alimentos,3148.16,Cartão de Crédito,Entregue,5,Curitiba,False
+114,2024-01-01 11:18:00,CLI340,Alimentos,4435.59,Boleto,Em Trânsito,2,Salvador,True
+115,2024-01-01 11:24:00,CLI151,Moda,3098.52,Cartão de Crédito,Entregue,4,Porto Alegre,False
+116,2024-01-01 11:30:00,CLI195,Eletrônicos,1203.15,Pix,Entregue,2,Belo Horizonte,False
+117,2024-01-01 11:36:00,CLI321,Alimentos,170.78,Cartão de Crédito,Entregue,4,Porto Alegre,False
+118,2024-01-01 11:42:00,CLI330,Moda,4356.99,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+119,2024-01-01 11:48:00,CLI336,Casa e Decoração,155.28,Pix,Entregue,2,Curitiba,False
+120,2024-01-01 11:54:00,CLI242,Moda,4379.77,Boleto,Entregue,4,São Paulo,False
+121,2024-01-01 12:00:00,CLI270,Beleza,2668.24,Pix,Entregue,3,Salvador,False
+122,2024-01-01 12:06:00,CLI128,Alimentos,4698.39,Pix,Entregue,5,São Paulo,True
+123,2024-01-01 12:12:00,CLI135,Alimentos,4003.98,Pix,Em Trânsito,5,Porto Alegre,False
+124,2024-01-01 12:18:00,CLI112,Beleza,4989.77,Cartão de Crédito,Em Trânsito,2,São Paulo,False
+125,2024-01-01 12:24:00,CLI259,Moda,1786.02,Cartão de Crédito,Entregue,5,Curitiba,False
+126,2024-01-01 12:30:00,CLI286,Eletrônicos,3847.58,Pix,Entregue,5,Salvador,False
+127,2024-01-01 12:36:00,CLI342,Eletrônicos,2039.56,Cartão de Crédito,Entregue,4,Porto Alegre,False
+128,2024-01-01 12:42:00,CLI185,Casa e Decoração,2425.38,Pix,Entregue,2,Salvador,False
+129,2024-01-01 12:48:00,CLI383,Alimentos,3156.15,Boleto,Entregue,5,Belo Horizonte,False
+130,2024-01-01 12:54:00,CLI165,Casa e Decoração,4374.7,Cartão de Crédito,Entregue,5,São Paulo,False
+131,2024-01-01 13:00:00,CLI269,Eletrônicos,4921.21,Cartão de Crédito,Entregue,5,Salvador,False
+132,2024-01-01 13:06:00,CLI144,Eletrônicos,3852.95,Pix,Em Trânsito,2,Rio de Janeiro,False
+133,2024-01-01 13:12:00,CLI161,Eletrônicos,2117.95,Cartão de Crédito,Entregue,2,São Paulo,False
+134,2024-01-01 13:18:00,CLI233,Moda,2135.72,Pix,Entregue,4,Belo Horizonte,False
+135,2024-01-01 13:24:00,CLI383,Alimentos,3701.03,Cartão de Crédito,Entregue,4,Salvador,False
+136,2024-01-01 13:30:00,CLI127,Moda,1231.95,Pix,Entregue,4,Porto Alegre,False
+137,2024-01-01 13:36:00,CLI207,Moda,596.85,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+138,2024-01-01 13:42:00,CLI143,Beleza,1805.38,Pix,Entregue,5,Rio de Janeiro,True
+139,2024-01-01 13:48:00,CLI385,Moda,1471.83,Cartão de Crédito,Entregue,5,Salvador,False
+140,2024-01-01 13:54:00,CLI227,Moda,1516.73,Cartão de Crédito,Entregue,4,Curitiba,False
+141,2024-01-01 14:00:00,CLI330,Casa e Decoração,1206.36,Cartão de Crédito,Entregue,5,São Paulo,False
+142,2024-01-01 14:06:00,CLI289,Moda,258.36,Pix,Entregue,4,Porto Alegre,False
+143,2024-01-01 14:12:00,CLI324,Alimentos,138.48,Pix,Em Trânsito,4,Curitiba,False
+144,2024-01-01 14:18:00,CLI382,Beleza,4939.23,Cartão de Crédito,Em Trânsito,4,Salvador,False
+145,2024-01-01 14:24:00,CLI220,Beleza,2167.48,Cartão de Crédito,Em Trânsito,5,Salvador,False
+146,2024-01-01 14:30:00,CLI215,Eletrônicos,1952.42,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+147,2024-01-01 14:36:00,CLI332,Beleza,3414.25,Pix,Entregue,5,Salvador,False
+148,2024-01-01 14:42:00,CLI358,Moda,1130.36,Pix,Cancelado,4,Porto Alegre,True
+149,2024-01-01 14:48:00,CLI297,Moda,4752.31,Cartão de Crédito,Entregue,5,Curitiba,False
+150,2024-01-01 14:54:00,CLI236,Moda,3942.41,Cartão de Crédito,Entregue,3,Porto Alegre,False
+151,2024-01-01 15:00:00,CLI264,Beleza,492.58,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+152,2024-01-01 15:06:00,CLI324,Moda,2117.02,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+153,2024-01-01 15:12:00,CLI333,Moda,4401.64,Cartão de Crédito,Em Trânsito,4,São Paulo,False
+154,2024-01-01 15:18:00,CLI271,Alimentos,4726.42,Boleto,Entregue,5,São Paulo,False
+155,2024-01-01 15:24:00,CLI251,Eletrônicos,2363.64,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+156,2024-01-01 15:30:00,CLI259,Eletrônicos,3086.39,Pix,Entregue,2,Salvador,False
+157,2024-01-01 15:36:00,CLI195,Eletrônicos,876.82,Cartão de Crédito,Entregue,5,Porto Alegre,True
+158,2024-01-01 15:42:00,CLI332,Eletrônicos,4956.28,Cartão de Crédito,Em Trânsito,4,Rio de Janeiro,True
+159,2024-01-01 15:48:00,CLI279,Eletrônicos,1196.77,Pix,Entregue,5,São Paulo,False
+160,2024-01-01 15:54:00,CLI212,Eletrônicos,4716.52,Pix,Entregue,5,Rio de Janeiro,True
+161,2024-01-01 16:00:00,CLI151,Alimentos,3265.75,Boleto,Cancelado,5,Salvador,True
+162,2024-01-01 16:06:00,CLI367,Eletrônicos,3058.3,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+163,2024-01-01 16:12:00,CLI394,Moda,2587.81,Cartão de Crédito,Entregue,5,Porto Alegre,False
+164,2024-01-01 16:18:00,CLI212,Beleza,1191.82,Pix,Entregue,3,Curitiba,False
+165,2024-01-01 16:24:00,CLI200,Moda,923.81,Cartão de Crédito,Entregue,5,Salvador,True
+166,2024-01-01 16:30:00,CLI212,Alimentos,1141.41,Cartão de Crédito,Entregue,4,São Paulo,False
+167,2024-01-01 16:36:00,CLI180,Eletrônicos,972.87,Cartão de Crédito,Entregue,4,Porto Alegre,True
+168,2024-01-01 16:42:00,CLI286,Eletrônicos,3908.94,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+169,2024-01-01 16:48:00,CLI212,Eletrônicos,1783.12,Pix,Entregue,3,Rio de Janeiro,False
+170,2024-01-01 16:54:00,CLI101,Eletrônicos,336.32,Cartão de Crédito,Em Trânsito,5,Curitiba,False
+171,2024-01-01 17:00:00,CLI229,Moda,4847.06,Cartão de Crédito,Entregue,2,São Paulo,False
+172,2024-01-01 17:06:00,CLI319,Eletrônicos,4424.74,Cartão de Crédito,Entregue,5,São Paulo,True
+173,2024-01-01 17:12:00,CLI153,Eletrônicos,4642.37,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+174,2024-01-01 17:18:00,CLI323,Eletrônicos,4974.79,Cartão de Crédito,Entregue,1,São Paulo,False
+175,2024-01-01 17:24:00,CLI324,Moda,910.78,Cartão de Crédito,Entregue,5,Curitiba,False
+176,2024-01-01 17:30:00,CLI225,Eletrônicos,2011.4,Cartão de Crédito,Em Trânsito,1,Belo Horizonte,True
+177,2024-01-01 17:36:00,CLI229,Moda,3803.28,Pix,Em Trânsito,4,Belo Horizonte,False
+178,2024-01-01 17:42:00,CLI152,Moda,3495.3,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+179,2024-01-01 17:48:00,CLI271,Alimentos,811.78,Cartão de Crédito,Cancelado,2,Rio de Janeiro,False
+180,2024-01-01 17:54:00,CLI317,Eletrônicos,4088.37,Pix,Entregue,5,São Paulo,False
+181,2024-01-01 18:00:00,CLI259,Casa e Decoração,1160.98,Pix,Entregue,1,Belo Horizonte,False
+182,2024-01-01 18:06:00,CLI297,Alimentos,1157.9,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+183,2024-01-01 18:12:00,CLI346,Eletrônicos,2708.02,Cartão de Crédito,Em Trânsito,5,Curitiba,False
+184,2024-01-01 18:18:00,CLI302,Beleza,2985.05,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+185,2024-01-01 18:24:00,CLI283,Beleza,2921.43,Pix,Entregue,3,Salvador,False
+186,2024-01-01 18:30:00,CLI222,Eletrônicos,502.86,Boleto,Entregue,4,Salvador,False
+187,2024-01-01 18:36:00,CLI354,Moda,4393.43,Pix,Entregue,4,Rio de Janeiro,False
+188,2024-01-01 18:42:00,CLI393,Casa e Decoração,1364.72,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+189,2024-01-01 18:48:00,CLI379,Casa e Decoração,691.1,Pix,Em Trânsito,4,Belo Horizonte,False
+190,2024-01-01 18:54:00,CLI197,Eletrônicos,4449.3,Cartão de Crédito,Em Trânsito,5,Porto Alegre,False
+191,2024-01-01 19:00:00,CLI297,Eletrônicos,4780.47,Cartão de Crédito,Entregue,5,Salvador,False
+192,2024-01-01 19:06:00,CLI339,Moda,4317.53,Cartão de Crédito,Cancelado,4,Curitiba,False
+193,2024-01-01 19:12:00,CLI243,Moda,4057.1,Boleto,Entregue,5,Belo Horizonte,False
+194,2024-01-01 19:18:00,CLI196,Alimentos,3293.45,Cartão de Crédito,Cancelado,4,São Paulo,False
+195,2024-01-01 19:24:00,CLI300,Moda,2776.74,Pix,Entregue,5,Salvador,True
+196,2024-01-01 19:30:00,CLI223,Moda,480.58,Cartão de Crédito,Entregue,2,Curitiba,False
+197,2024-01-01 19:36:00,CLI286,Casa e Decoração,2071.84,Cartão de Crédito,Entregue,5,Curitiba,False
+198,2024-01-01 19:42:00,CLI358,Eletrônicos,1894.81,Cartão de Crédito,Em Trânsito,4,Belo Horizonte,True
+199,2024-01-01 19:48:00,CLI247,Moda,1335.78,Cartão de Crédito,Entregue,4,Curitiba,False
+200,2024-01-01 19:54:00,CLI351,Casa e Decoração,3630.93,Pix,Entregue,5,Belo Horizonte,False
+201,2024-01-01 20:00:00,CLI246,Beleza,2504.58,Cartão de Crédito,Entregue,5,Rio de Janeiro,True
+202,2024-01-01 20:06:00,CLI247,Moda,451.18,Pix,Entregue,1,Salvador,False
+203,2024-01-01 20:12:00,CLI298,Moda,1139.91,Pix,Entregue,3,Porto Alegre,False
+204,2024-01-01 20:18:00,CLI227,Eletrônicos,3432.13,Boleto,Entregue,5,Rio de Janeiro,False
+205,2024-01-01 20:24:00,CLI138,Moda,426.85,Cartão de Crédito,Em Trânsito,5,Salvador,False
+206,2024-01-01 20:30:00,CLI228,Moda,4263.47,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+207,2024-01-01 20:36:00,CLI366,Eletrônicos,2500.98,Cartão de Crédito,Entregue,5,Salvador,True
+208,2024-01-01 20:42:00,CLI250,Moda,2428.9,Boleto,Entregue,5,Belo Horizonte,False
+209,2024-01-01 20:48:00,CLI397,Moda,2982.42,Boleto,Em Trânsito,5,Rio de Janeiro,False
+210,2024-01-01 20:54:00,CLI198,Eletrônicos,4132.17,Cartão de Crédito,Em Trânsito,4,São Paulo,False
+211,2024-01-01 21:00:00,CLI362,Moda,1771.66,Pix,Entregue,3,São Paulo,True
+212,2024-01-01 21:06:00,CLI351,Eletrônicos,3406.18,Cartão de Crédito,Entregue,5,Salvador,False
+213,2024-01-01 21:12:00,CLI243,Moda,2850.37,Pix,Entregue,5,São Paulo,True
+214,2024-01-01 21:18:00,CLI211,Eletrônicos,1371.79,Cartão de Crédito,Entregue,1,Belo Horizonte,True
+215,2024-01-01 21:24:00,CLI159,Beleza,4399.22,Pix,Em Trânsito,4,Curitiba,False
+216,2024-01-01 21:30:00,CLI101,Alimentos,3997.26,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+217,2024-01-01 21:36:00,CLI353,Alimentos,3309.34,Pix,Entregue,5,Curitiba,False
+218,2024-01-01 21:42:00,CLI239,Casa e Decoração,4260.38,Pix,Entregue,4,Rio de Janeiro,False
+219,2024-01-01 21:48:00,CLI136,Moda,4343.11,Pix,Em Trânsito,4,Porto Alegre,False
+220,2024-01-01 21:54:00,CLI259,Eletrônicos,3556.4,Cartão de Crédito,Entregue,4,Curitiba,False
+221,2024-01-01 22:00:00,CLI108,Moda,4193.22,Cartão de Crédito,Entregue,4,São Paulo,False
+222,2024-01-01 22:06:00,CLI332,Alimentos,3502.48,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+223,2024-01-01 22:12:00,CLI198,Casa e Decoração,3416.7,Cartão de Crédito,Em Trânsito,2,Rio de Janeiro,False
+224,2024-01-01 22:18:00,CLI246,Moda,3112.13,Cartão de Crédito,Entregue,5,São Paulo,False
+225,2024-01-01 22:24:00,CLI307,Eletrônicos,3775.95,Boleto,Entregue,4,Rio de Janeiro,True
+226,2024-01-01 22:30:00,CLI230,Moda,835.1,Cartão de Crédito,Entregue,5,Porto Alegre,False
+227,2024-01-01 22:36:00,CLI251,Moda,4410.31,Cartão de Crédito,Entregue,5,Belo Horizonte,True
+228,2024-01-01 22:42:00,CLI153,Alimentos,4365.63,Cartão de Crédito,Entregue,4,Salvador,False
+229,2024-01-01 22:48:00,CLI219,Alimentos,194.77,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+230,2024-01-01 22:54:00,CLI260,Moda,4137.79,Pix,Entregue,4,Porto Alegre,True
+231,2024-01-01 23:00:00,CLI215,Beleza,687.91,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+232,2024-01-01 23:06:00,CLI174,Alimentos,1708.84,Boleto,Entregue,4,Salvador,False
+233,2024-01-01 23:12:00,CLI212,Eletrônicos,3730.37,Cartão de Crédito,Em Trânsito,5,Curitiba,False
+234,2024-01-01 23:18:00,CLI203,Eletrônicos,845.76,Boleto,Entregue,5,Rio de Janeiro,False
+235,2024-01-01 23:24:00,CLI353,Eletrônicos,4098.94,Pix,Cancelado,4,Salvador,False
+236,2024-01-01 23:30:00,CLI326,Eletrônicos,4169.06,Cartão de Crédito,Entregue,3,São Paulo,False
+237,2024-01-01 23:36:00,CLI211,Eletrônicos,2561.97,Boleto,Entregue,5,Porto Alegre,False
+238,2024-01-01 23:42:00,CLI198,Eletrônicos,81.61,Cartão de Crédito,Entregue,5,Curitiba,False
+239,2024-01-01 23:48:00,CLI252,Moda,1470.84,Pix,Entregue,4,São Paulo,False
+240,2024-01-01 23:54:00,CLI293,Eletrônicos,3103.79,Cartão de Crédito,Entregue,5,São Paulo,False
+241,2024-01-02 00:00:00,CLI262,Beleza,4906.87,Pix,Entregue,4,Porto Alegre,False
+242,2024-01-02 00:06:00,CLI307,Eletrônicos,3177.48,Pix,Entregue,5,Curitiba,False
+243,2024-01-02 00:12:00,CLI268,Moda,1336.03,Pix,Em Trânsito,3,São Paulo,True
+244,2024-01-02 00:18:00,CLI260,Moda,3188.33,Pix,Entregue,5,São Paulo,False
+245,2024-01-02 00:24:00,CLI167,Beleza,2722.93,Cartão de Crédito,Em Trânsito,4,Curitiba,False
+246,2024-01-02 00:30:00,CLI388,Eletrônicos,3910.23,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+247,2024-01-02 00:36:00,CLI376,Moda,579.55,Cartão de Crédito,Entregue,2,São Paulo,False
+248,2024-01-02 00:42:00,CLI234,Beleza,3817.09,Cartão de Crédito,Entregue,3,Rio de Janeiro,False
+249,2024-01-02 00:48:00,CLI294,Beleza,2729.27,Pix,Entregue,5,Curitiba,False
+250,2024-01-02 00:54:00,CLI227,Casa e Decoração,4816.81,Cartão de Crédito,Entregue,4,São Paulo,False
+251,2024-01-02 01:00:00,CLI132,Moda,1742.27,Boleto,Entregue,5,Porto Alegre,True
+252,2024-01-02 01:06:00,CLI275,Eletrônicos,3181.48,Pix,Entregue,1,Salvador,False
+253,2024-01-02 01:12:00,CLI121,Alimentos,4663.54,Pix,Entregue,4,Rio de Janeiro,False
+254,2024-01-02 01:18:00,CLI337,Beleza,557.42,Cartão de Crédito,Entregue,4,Salvador,False
+255,2024-01-02 01:24:00,CLI257,Alimentos,4689.28,Pix,Em Trânsito,1,Salvador,False
+256,2024-01-02 01:30:00,CLI137,Alimentos,3455.03,Boleto,Em Trânsito,3,São Paulo,False
+257,2024-01-02 01:36:00,CLI329,Moda,385.79,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+258,2024-01-02 01:42:00,CLI150,Casa e Decoração,1539.77,Pix,Entregue,4,Rio de Janeiro,False
+259,2024-01-02 01:48:00,CLI363,Eletrônicos,3555.45,Pix,Entregue,4,Belo Horizonte,False
+260,2024-01-02 01:54:00,CLI382,Moda,383.39,Cartão de Crédito,Entregue,5,Salvador,False
+261,2024-01-02 02:00:00,CLI126,Moda,2931.74,Cartão de Crédito,Em Trânsito,5,Rio de Janeiro,True
+262,2024-01-02 02:06:00,CLI325,Moda,1762.12,Cartão de Crédito,Entregue,1,Belo Horizonte,False
+263,2024-01-02 02:12:00,CLI376,Eletrônicos,3123.53,Cartão de Crédito,Entregue,4,Curitiba,True
+264,2024-01-02 02:18:00,CLI385,Eletrônicos,276.42,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+265,2024-01-02 02:24:00,CLI196,Alimentos,4364.11,Cartão de Crédito,Entregue,5,Porto Alegre,True
+266,2024-01-02 02:30:00,CLI383,Moda,4868.77,Cartão de Crédito,Entregue,5,São Paulo,False
+267,2024-01-02 02:36:00,CLI246,Alimentos,4845.95,Cartão de Crédito,Em Trânsito,4,Curitiba,False
+268,2024-01-02 02:42:00,CLI103,Eletrônicos,3760.78,Boleto,Entregue,5,Curitiba,False
+269,2024-01-02 02:48:00,CLI134,Moda,693.93,Cartão de Crédito,Entregue,5,Porto Alegre,True
+270,2024-01-02 02:54:00,CLI291,Moda,3803.4,Boleto,Cancelado,5,Belo Horizonte,True
+271,2024-01-02 03:00:00,CLI148,Eletrônicos,171.71,Cartão de Crédito,Entregue,5,São Paulo,True
+272,2024-01-02 03:06:00,CLI116,Moda,159.51,Cartão de Crédito,Entregue,3,Belo Horizonte,True
+273,2024-01-02 03:12:00,CLI271,Eletrônicos,1651.87,Cartão de Crédito,Entregue,1,Rio de Janeiro,False
+274,2024-01-02 03:18:00,CLI319,Eletrônicos,2468.78,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+275,2024-01-02 03:24:00,CLI257,Beleza,3863.52,Cartão de Crédito,Em Trânsito,5,Curitiba,False
+276,2024-01-02 03:30:00,CLI145,Moda,3432.31,Pix,Entregue,3,São Paulo,True
+277,2024-01-02 03:36:00,CLI105,Casa e Decoração,2257.22,Cartão de Crédito,Em Trânsito,4,Belo Horizonte,False
+278,2024-01-02 03:42:00,CLI198,Moda,1404.45,Pix,Entregue,1,São Paulo,False
+279,2024-01-02 03:48:00,CLI332,Alimentos,4985.77,Pix,Em Trânsito,4,São Paulo,False
+280,2024-01-02 03:54:00,CLI136,Casa e Decoração,2159.6,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+281,2024-01-02 04:00:00,CLI379,Alimentos,2284.37,Cartão de Crédito,Em Trânsito,5,Rio de Janeiro,False
+282,2024-01-02 04:06:00,CLI280,Moda,859.94,Pix,Entregue,4,Curitiba,True
+283,2024-01-02 04:12:00,CLI194,Moda,3984.31,Cartão de Crédito,Cancelado,4,Porto Alegre,False
+284,2024-01-02 04:18:00,CLI198,Moda,3483.73,Cartão de Crédito,Entregue,1,São Paulo,False
+285,2024-01-02 04:24:00,CLI287,Beleza,1142.81,Boleto,Entregue,4,Porto Alegre,True
+286,2024-01-02 04:30:00,CLI215,Casa e Decoração,457.79,Cartão de Crédito,Em Trânsito,5,Curitiba,False
+287,2024-01-02 04:36:00,CLI290,Beleza,3418.47,Pix,Entregue,5,São Paulo,False
+288,2024-01-02 04:42:00,CLI352,Eletrônicos,3289.83,Boleto,Em Trânsito,5,São Paulo,True
+289,2024-01-02 04:48:00,CLI260,Casa e Decoração,1402.63,Cartão de Crédito,Entregue,1,Salvador,False
+290,2024-01-02 04:54:00,CLI355,Beleza,4756.77,Cartão de Crédito,Entregue,5,Porto Alegre,False
+291,2024-01-02 05:00:00,CLI227,Eletrônicos,797.74,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+292,2024-01-02 05:06:00,CLI117,Eletrônicos,2190.06,Cartão de Crédito,Entregue,5,Rio de Janeiro,True
+293,2024-01-02 05:12:00,CLI380,Casa e Decoração,4720.9,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+294,2024-01-02 05:18:00,CLI322,Alimentos,2127.65,Pix,Entregue,4,Porto Alegre,False
+295,2024-01-02 05:24:00,CLI153,Casa e Decoração,3210.7,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+296,2024-01-02 05:30:00,CLI157,Eletrônicos,2018.09,Cartão de Crédito,Entregue,2,Belo Horizonte,False
+297,2024-01-02 05:36:00,CLI273,Casa e Decoração,1407.37,Boleto,Entregue,4,Salvador,True
+298,2024-01-02 05:42:00,CLI379,Eletrônicos,4920.69,Pix,Entregue,4,Rio de Janeiro,True
+299,2024-01-02 05:48:00,CLI213,Eletrônicos,2076.2,Pix,Entregue,4,São Paulo,False
+300,2024-01-02 05:54:00,CLI387,Eletrônicos,4475.79,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+301,2024-01-02 06:00:00,CLI250,Casa e Decoração,1188.28,Pix,Entregue,4,Rio de Janeiro,False
+302,2024-01-02 06:06:00,CLI226,Alimentos,1104.87,Cartão de Crédito,Em Trânsito,2,Salvador,False
+303,2024-01-02 06:12:00,CLI254,Moda,204.11,Cartão de Crédito,Em Trânsito,5,Rio de Janeiro,False
+304,2024-01-02 06:18:00,CLI372,Moda,3275.75,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+305,2024-01-02 06:24:00,CLI203,Beleza,1874.21,Pix,Entregue,5,Salvador,False
+306,2024-01-02 06:30:00,CLI398,Moda,4328.57,Cartão de Crédito,Em Trânsito,5,Belo Horizonte,True
+307,2024-01-02 06:36:00,CLI345,Casa e Decoração,2392.39,Cartão de Crédito,Entregue,5,Curitiba,False
+308,2024-01-02 06:42:00,CLI275,Moda,4842.56,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+309,2024-01-02 06:48:00,CLI138,Moda,968.35,Cartão de Crédito,Entregue,2,Porto Alegre,False
+310,2024-01-02 06:54:00,CLI269,Moda,4349.68,Pix,Entregue,4,Salvador,False
+311,2024-01-02 07:00:00,CLI346,Moda,3894.15,Pix,Entregue,4,Belo Horizonte,True
+312,2024-01-02 07:06:00,CLI125,Casa e Decoração,3866.06,Pix,Entregue,3,Rio de Janeiro,True
+313,2024-01-02 07:12:00,CLI112,Moda,4231.68,Cartão de Crédito,Cancelado,3,Salvador,True
+314,2024-01-02 07:18:00,CLI135,Eletrônicos,3817.07,Cartão de Crédito,Em Trânsito,5,São Paulo,False
+315,2024-01-02 07:24:00,CLI272,Beleza,3149.79,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+316,2024-01-02 07:30:00,CLI119,Moda,699.66,Cartão de Crédito,Entregue,5,Salvador,False
+317,2024-01-02 07:36:00,CLI363,Moda,211.0,Cartão de Crédito,Em Trânsito,3,Belo Horizonte,True
+318,2024-01-02 07:42:00,CLI241,Beleza,4608.2,Pix,Entregue,5,Salvador,False
+319,2024-01-02 07:48:00,CLI242,Alimentos,3102.42,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+320,2024-01-02 07:54:00,CLI191,Eletrônicos,3992.86,Cartão de Crédito,Entregue,4,São Paulo,False
+321,2024-01-02 08:00:00,CLI387,Beleza,2433.54,Cartão de Crédito,Em Trânsito,5,São Paulo,False
+322,2024-01-02 08:06:00,CLI314,Alimentos,630.68,Cartão de Crédito,Entregue,4,Porto Alegre,False
+323,2024-01-02 08:12:00,CLI150,Moda,669.67,Cartão de Crédito,Em Trânsito,4,Salvador,False
+324,2024-01-02 08:18:00,CLI252,Eletrônicos,3443.55,Boleto,Em Trânsito,5,Belo Horizonte,True
+325,2024-01-02 08:24:00,CLI285,Casa e Decoração,2180.01,Pix,Entregue,4,São Paulo,False
+326,2024-01-02 08:30:00,CLI162,Alimentos,1042.6,Boleto,Entregue,4,São Paulo,True
+327,2024-01-02 08:36:00,CLI289,Moda,2483.39,Cartão de Crédito,Entregue,5,Curitiba,False
+328,2024-01-02 08:42:00,CLI224,Beleza,367.83,Cartão de Crédito,Entregue,5,Curitiba,False
+329,2024-01-02 08:48:00,CLI249,Casa e Decoração,2930.76,Cartão de Crédito,Entregue,2,São Paulo,False
+330,2024-01-02 08:54:00,CLI157,Eletrônicos,1381.52,Cartão de Crédito,Entregue,3,Salvador,False
+331,2024-01-02 09:00:00,CLI279,Moda,3997.92,Pix,Entregue,1,Porto Alegre,False
+332,2024-01-02 09:06:00,CLI269,Eletrônicos,1586.29,Cartão de Crédito,Em Trânsito,5,São Paulo,False
+333,2024-01-02 09:12:00,CLI370,Casa e Decoração,2303.34,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+334,2024-01-02 09:18:00,CLI153,Eletrônicos,107.52,Cartão de Crédito,Entregue,3,Belo Horizonte,False
+335,2024-01-02 09:24:00,CLI200,Alimentos,408.61,Cartão de Crédito,Entregue,5,Porto Alegre,False
+336,2024-01-02 09:30:00,CLI363,Casa e Decoração,1992.84,Pix,Entregue,5,Rio de Janeiro,False
+337,2024-01-02 09:36:00,CLI152,Beleza,2425.7,Cartão de Crédito,Entregue,4,Porto Alegre,False
+338,2024-01-02 09:42:00,CLI159,Moda,3020.1,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+339,2024-01-02 09:48:00,CLI207,Casa e Decoração,1493.73,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+340,2024-01-02 09:54:00,CLI104,Eletrônicos,3490.16,Cartão de Crédito,Entregue,2,Belo Horizonte,False
+341,2024-01-02 10:00:00,CLI202,Casa e Decoração,4307.61,Pix,Entregue,4,Curitiba,False
+342,2024-01-02 10:06:00,CLI295,Eletrônicos,3910.26,Pix,Entregue,5,Salvador,True
+343,2024-01-02 10:12:00,CLI361,Moda,246.11,Boleto,Entregue,4,Rio de Janeiro,False
+344,2024-01-02 10:18:00,CLI146,Casa e Decoração,2428.51,Pix,Cancelado,5,Curitiba,True
+345,2024-01-02 10:24:00,CLI243,Eletrônicos,569.4,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+346,2024-01-02 10:30:00,CLI368,Eletrônicos,1248.12,Pix,Entregue,1,Curitiba,False
+347,2024-01-02 10:36:00,CLI223,Casa e Decoração,4933.98,Cartão de Crédito,Entregue,3,Belo Horizonte,False
+348,2024-01-02 10:42:00,CLI205,Casa e Decoração,755.35,Cartão de Crédito,Entregue,4,Porto Alegre,False
+349,2024-01-02 10:48:00,CLI257,Alimentos,2519.5,Pix,Entregue,4,Curitiba,False
+350,2024-01-02 10:54:00,CLI246,Alimentos,3109.87,Cartão de Crédito,Entregue,1,Rio de Janeiro,False
+351,2024-01-02 11:00:00,CLI244,Moda,3527.2,Boleto,Entregue,5,Rio de Janeiro,False
+352,2024-01-02 11:06:00,CLI219,Moda,2820.26,Cartão de Crédito,Entregue,5,Salvador,False
+353,2024-01-02 11:12:00,CLI374,Moda,98.37,Pix,Entregue,5,Belo Horizonte,False
+354,2024-01-02 11:18:00,CLI191,Eletrônicos,1665.98,Pix,Entregue,5,Rio de Janeiro,False
+355,2024-01-02 11:24:00,CLI157,Beleza,2612.67,Pix,Entregue,4,São Paulo,False
+356,2024-01-02 11:30:00,CLI328,Alimentos,484.94,Pix,Cancelado,5,Porto Alegre,False
+357,2024-01-02 11:36:00,CLI216,Moda,1785.6,Pix,Entregue,3,Curitiba,False
+358,2024-01-02 11:42:00,CLI378,Moda,214.36,Cartão de Crédito,Entregue,5,Salvador,False
+359,2024-01-02 11:48:00,CLI226,Beleza,438.96,Cartão de Crédito,Entregue,5,Porto Alegre,False
+360,2024-01-02 11:54:00,CLI228,Eletrônicos,2014.77,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+361,2024-01-02 12:00:00,CLI157,Alimentos,706.94,Pix,Entregue,5,Salvador,False
+362,2024-01-02 12:06:00,CLI221,Moda,2859.33,Cartão de Crédito,Entregue,5,Curitiba,True
+363,2024-01-02 12:12:00,CLI100,Alimentos,3462.85,Pix,Entregue,4,Curitiba,False
+364,2024-01-02 12:18:00,CLI338,Eletrônicos,4012.9,Cartão de Crédito,Entregue,4,São Paulo,False
+365,2024-01-02 12:24:00,CLI389,Beleza,1040.74,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+366,2024-01-02 12:30:00,CLI195,Beleza,879.04,Pix,Entregue,2,Salvador,False
+367,2024-01-02 12:36:00,CLI225,Alimentos,567.61,Cartão de Crédito,Entregue,5,Salvador,False
+368,2024-01-02 12:42:00,CLI217,Alimentos,3200.33,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+369,2024-01-02 12:48:00,CLI147,Beleza,3547.05,Cartão de Crédito,Entregue,3,São Paulo,False
+370,2024-01-02 12:54:00,CLI188,Casa e Decoração,206.35,Boleto,Em Trânsito,5,São Paulo,True
+371,2024-01-02 13:00:00,CLI336,Eletrônicos,4684.25,Pix,Entregue,5,Salvador,False
+372,2024-01-02 13:06:00,CLI371,Alimentos,307.26,Cartão de Crédito,Entregue,5,Salvador,False
+373,2024-01-02 13:12:00,CLI288,Alimentos,2729.42,Cartão de Crédito,Entregue,5,Porto Alegre,False
+374,2024-01-02 13:18:00,CLI291,Moda,3559.85,Cartão de Crédito,Em Trânsito,5,Porto Alegre,False
+375,2024-01-02 13:24:00,CLI168,Casa e Decoração,4361.3,Pix,Entregue,5,Porto Alegre,True
+376,2024-01-02 13:30:00,CLI377,Beleza,3584.73,Pix,Entregue,5,São Paulo,False
+377,2024-01-02 13:36:00,CLI346,Beleza,4018.55,Cartão de Crédito,Entregue,3,Rio de Janeiro,False
+378,2024-01-02 13:42:00,CLI175,Moda,1730.28,Cartão de Crédito,Entregue,4,Curitiba,False
+379,2024-01-02 13:48:00,CLI253,Eletrônicos,4083.38,Cartão de Crédito,Entregue,5,Porto Alegre,False
+380,2024-01-02 13:54:00,CLI243,Beleza,446.57,Pix,Entregue,4,Rio de Janeiro,False
+381,2024-01-02 14:00:00,CLI185,Casa e Decoração,4479.34,Pix,Em Trânsito,5,Belo Horizonte,False
+382,2024-01-02 14:06:00,CLI284,Eletrônicos,2760.58,Cartão de Crédito,Entregue,5,Porto Alegre,False
+383,2024-01-02 14:12:00,CLI384,Beleza,4095.62,Cartão de Crédito,Entregue,3,Curitiba,False
+384,2024-01-02 14:18:00,CLI319,Beleza,2288.98,Cartão de Crédito,Cancelado,5,Belo Horizonte,True
+385,2024-01-02 14:24:00,CLI168,Moda,3235.71,Boleto,Entregue,5,Belo Horizonte,False
+386,2024-01-02 14:30:00,CLI146,Alimentos,2655.69,Cartão de Crédito,Entregue,4,Curitiba,False
+387,2024-01-02 14:36:00,CLI193,Moda,3671.37,Pix,Entregue,1,Porto Alegre,False
+388,2024-01-02 14:42:00,CLI337,Eletrônicos,454.07,Pix,Entregue,1,São Paulo,False
+389,2024-01-02 14:48:00,CLI303,Moda,348.74,Cartão de Crédito,Entregue,4,Curitiba,False
+390,2024-01-02 14:54:00,CLI317,Casa e Decoração,1273.16,Cartão de Crédito,Em Trânsito,5,Curitiba,False
+391,2024-01-02 15:00:00,CLI138,Eletrônicos,839.75,Cartão de Crédito,Entregue,4,Curitiba,False
+392,2024-01-02 15:06:00,CLI199,Moda,4365.33,Pix,Entregue,5,Belo Horizonte,False
+393,2024-01-02 15:12:00,CLI388,Moda,1135.11,Pix,Entregue,4,Rio de Janeiro,False
+394,2024-01-02 15:18:00,CLI353,Moda,4880.53,Pix,Em Trânsito,4,São Paulo,False
+395,2024-01-02 15:24:00,CLI321,Beleza,1717.63,Cartão de Crédito,Cancelado,5,Porto Alegre,False
+396,2024-01-02 15:30:00,CLI122,Moda,951.48,Cartão de Crédito,Em Trânsito,5,Porto Alegre,False
+397,2024-01-02 15:36:00,CLI349,Moda,3959.01,Boleto,Entregue,2,Rio de Janeiro,True
+398,2024-01-02 15:42:00,CLI109,Casa e Decoração,3310.6,Pix,Entregue,4,Curitiba,False
+399,2024-01-02 15:48:00,CLI345,Moda,2516.07,Cartão de Crédito,Entregue,1,São Paulo,False
+400,2024-01-02 15:54:00,CLI199,Eletrônicos,2799.05,Boleto,Entregue,4,Porto Alegre,False
+401,2024-01-02 16:00:00,CLI389,Moda,3610.05,Pix,Entregue,5,Salvador,False
+402,2024-01-02 16:06:00,CLI279,Eletrônicos,1180.85,Cartão de Crédito,Entregue,3,Porto Alegre,False
+403,2024-01-02 16:12:00,CLI322,Eletrônicos,4981.85,Pix,Entregue,4,Curitiba,True
+404,2024-01-02 16:18:00,CLI349,Moda,4875.23,Pix,Entregue,4,Salvador,False
+405,2024-01-02 16:24:00,CLI246,Moda,3269.11,Pix,Entregue,5,Rio de Janeiro,False
+406,2024-01-02 16:30:00,CLI195,Beleza,1037.74,Cartão de Crédito,Entregue,5,São Paulo,False
+407,2024-01-02 16:36:00,CLI356,Moda,3417.13,Cartão de Crédito,Entregue,1,Rio de Janeiro,False
+408,2024-01-02 16:42:00,CLI103,Alimentos,407.38,Boleto,Entregue,5,Rio de Janeiro,False
+409,2024-01-02 16:48:00,CLI115,Alimentos,201.73,Cartão de Crédito,Entregue,4,São Paulo,False
+410,2024-01-02 16:54:00,CLI379,Eletrônicos,1325.53,Cartão de Crédito,Entregue,4,São Paulo,False
+411,2024-01-02 17:00:00,CLI346,Alimentos,2339.98,Cartão de Crédito,Entregue,5,Porto Alegre,False
+412,2024-01-02 17:06:00,CLI357,Eletrônicos,4347.95,Cartão de Crédito,Entregue,5,Porto Alegre,False
+413,2024-01-02 17:12:00,CLI259,Beleza,3649.49,Pix,Entregue,5,São Paulo,False
+414,2024-01-02 17:18:00,CLI251,Eletrônicos,3726.4,Boleto,Em Trânsito,5,Salvador,False
+415,2024-01-02 17:24:00,CLI277,Moda,2156.19,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+416,2024-01-02 17:30:00,CLI262,Eletrônicos,1762.38,Cartão de Crédito,Entregue,5,Porto Alegre,True
+417,2024-01-02 17:36:00,CLI132,Beleza,1886.64,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+418,2024-01-02 17:42:00,CLI278,Moda,4938.87,Pix,Entregue,5,Salvador,False
+419,2024-01-02 17:48:00,CLI200,Alimentos,248.54,Pix,Entregue,4,São Paulo,False
+420,2024-01-02 17:54:00,CLI367,Eletrônicos,4341.81,Cartão de Crédito,Entregue,5,Salvador,True
+421,2024-01-02 18:00:00,CLI164,Casa e Decoração,2914.44,Pix,Em Trânsito,4,Porto Alegre,True
+422,2024-01-02 18:06:00,CLI267,Eletrônicos,2221.15,Pix,Entregue,3,Rio de Janeiro,False
+423,2024-01-02 18:12:00,CLI142,Beleza,3640.03,Pix,Em Trânsito,5,São Paulo,False
+424,2024-01-02 18:18:00,CLI143,Eletrônicos,2459.01,Boleto,Entregue,3,Curitiba,False
+425,2024-01-02 18:24:00,CLI384,Eletrônicos,4373.45,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+426,2024-01-02 18:30:00,CLI111,Eletrônicos,4508.47,Pix,Em Trânsito,4,Salvador,False
+427,2024-01-02 18:36:00,CLI194,Moda,2137.52,Cartão de Crédito,Entregue,1,São Paulo,False
+428,2024-01-02 18:42:00,CLI352,Alimentos,1420.3,Pix,Entregue,1,Salvador,False
+429,2024-01-02 18:48:00,CLI341,Eletrônicos,2982.13,Pix,Entregue,3,São Paulo,False
+430,2024-01-02 18:54:00,CLI134,Casa e Decoração,4566.2,Pix,Entregue,5,Porto Alegre,False
+431,2024-01-02 19:00:00,CLI314,Moda,1092.78,Pix,Entregue,4,Porto Alegre,False
+432,2024-01-02 19:06:00,CLI189,Moda,3133.68,Cartão de Crédito,Entregue,5,Porto Alegre,False
+433,2024-01-02 19:12:00,CLI363,Moda,3176.22,Cartão de Crédito,Entregue,5,Salvador,True
+434,2024-01-02 19:18:00,CLI192,Moda,3678.91,Boleto,Entregue,4,Curitiba,False
+435,2024-01-02 19:24:00,CLI189,Alimentos,701.26,Boleto,Entregue,5,Porto Alegre,False
+436,2024-01-02 19:30:00,CLI214,Eletrônicos,3593.33,Cartão de Crédito,Entregue,5,São Paulo,False
+437,2024-01-02 19:36:00,CLI204,Eletrônicos,4549.71,Cartão de Crédito,Entregue,5,Porto Alegre,False
+438,2024-01-02 19:42:00,CLI295,Beleza,939.43,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+439,2024-01-02 19:48:00,CLI213,Beleza,1225.84,Pix,Entregue,4,Porto Alegre,True
+440,2024-01-02 19:54:00,CLI174,Moda,4858.41,Pix,Entregue,5,Salvador,False
+441,2024-01-02 20:00:00,CLI316,Moda,945.84,Cartão de Crédito,Em Trânsito,5,Curitiba,False
+442,2024-01-02 20:06:00,CLI376,Alimentos,4279.21,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+443,2024-01-02 20:12:00,CLI348,Moda,2486.78,Pix,Entregue,4,Salvador,True
+444,2024-01-02 20:18:00,CLI263,Eletrônicos,1273.79,Pix,Entregue,5,Salvador,False
+445,2024-01-02 20:24:00,CLI291,Eletrônicos,4360.21,Cartão de Crédito,Entregue,4,Salvador,False
+446,2024-01-02 20:30:00,CLI326,Casa e Decoração,2254.26,Cartão de Crédito,Entregue,4,São Paulo,False
+447,2024-01-02 20:36:00,CLI276,Alimentos,2598.35,Cartão de Crédito,Entregue,4,Salvador,False
+448,2024-01-02 20:42:00,CLI198,Eletrônicos,1828.21,Cartão de Crédito,Entregue,5,São Paulo,False
+449,2024-01-02 20:48:00,CLI135,Eletrônicos,2985.11,Cartão de Crédito,Entregue,3,Salvador,False
+450,2024-01-02 20:54:00,CLI195,Eletrônicos,859.44,Pix,Em Trânsito,4,Belo Horizonte,False
+451,2024-01-02 21:00:00,CLI251,Alimentos,1985.85,Pix,Em Trânsito,5,Rio de Janeiro,False
+452,2024-01-02 21:06:00,CLI250,Eletrônicos,4848.59,Pix,Em Trânsito,4,Belo Horizonte,False
+453,2024-01-02 21:12:00,CLI289,Eletrônicos,1327.76,Pix,Entregue,2,Salvador,False
+454,2024-01-02 21:18:00,CLI323,Casa e Decoração,3300.85,Cartão de Crédito,Entregue,2,Rio de Janeiro,False
+455,2024-01-02 21:24:00,CLI136,Eletrônicos,1659.69,Cartão de Crédito,Entregue,5,Rio de Janeiro,False
+456,2024-01-02 21:30:00,CLI367,Alimentos,3878.69,Cartão de Crédito,Entregue,5,Curitiba,False
+457,2024-01-02 21:36:00,CLI282,Eletrônicos,697.82,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+458,2024-01-02 21:42:00,CLI112,Eletrônicos,4850.61,Pix,Entregue,5,Curitiba,True
+459,2024-01-02 21:48:00,CLI378,Eletrônicos,2296.26,Boleto,Entregue,5,Rio de Janeiro,False
+460,2024-01-02 21:54:00,CLI316,Casa e Decoração,1218.45,Cartão de Crédito,Entregue,4,São Paulo,False
+461,2024-01-02 22:00:00,CLI385,Beleza,413.81,Cartão de Crédito,Entregue,5,Rio de Janeiro,True
+462,2024-01-02 22:06:00,CLI372,Casa e Decoração,890.3,Pix,Entregue,5,Curitiba,False
+463,2024-01-02 22:12:00,CLI161,Moda,2622.88,Cartão de Crédito,Entregue,5,Belo Horizonte,False
+464,2024-01-02 22:18:00,CLI183,Alimentos,1718.17,Cartão de Crédito,Em Trânsito,3,Salvador,False
+465,2024-01-02 22:24:00,CLI316,Eletrônicos,4152.97,Pix,Entregue,5,Salvador,False
+466,2024-01-02 22:30:00,CLI286,Moda,2182.89,Pix,Entregue,5,Belo Horizonte,False
+467,2024-01-02 22:36:00,CLI118,Beleza,1281.14,Cartão de Crédito,Entregue,4,Salvador,True
+468,2024-01-02 22:42:00,CLI276,Eletrônicos,3104.87,Cartão de Crédito,Entregue,4,Salvador,True
+469,2024-01-02 22:48:00,CLI199,Eletrônicos,3548.55,Pix,Entregue,1,Curitiba,False
+470,2024-01-02 22:54:00,CLI332,Eletrônicos,876.86,Cartão de Crédito,Entregue,3,Belo Horizonte,False
+471,2024-01-02 23:00:00,CLI175,Eletrônicos,879.72,Cartão de Crédito,Entregue,5,Porto Alegre,False
+472,2024-01-02 23:06:00,CLI364,Eletrônicos,231.52,Pix,Entregue,1,São Paulo,False
+473,2024-01-02 23:12:00,CLI383,Alimentos,3695.19,Cartão de Crédito,Entregue,4,São Paulo,False
+474,2024-01-02 23:18:00,CLI305,Moda,3335.83,Pix,Entregue,5,Salvador,False
+475,2024-01-02 23:24:00,CLI322,Beleza,2399.42,Cartão de Crédito,Entregue,2,São Paulo,True
+476,2024-01-02 23:30:00,CLI151,Casa e Decoração,4228.64,Boleto,Entregue,5,Belo Horizonte,True
+477,2024-01-02 23:36:00,CLI243,Moda,4038.07,Cartão de Crédito,Entregue,4,Belo Horizonte,True
+478,2024-01-02 23:42:00,CLI168,Moda,2947.5,Cartão de Crédito,Cancelado,4,Rio de Janeiro,False
+479,2024-01-02 23:48:00,CLI198,Moda,4347.94,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+480,2024-01-02 23:54:00,CLI124,Alimentos,1068.91,Cartão de Crédito,Entregue,4,São Paulo,False
+481,2024-01-03 00:00:00,CLI152,Moda,604.0,Pix,Entregue,1,Porto Alegre,True
+482,2024-01-03 00:06:00,CLI250,Alimentos,1385.26,Boleto,Entregue,5,Rio de Janeiro,False
+483,2024-01-03 00:12:00,CLI243,Moda,332.58,Cartão de Crédito,Entregue,5,Rio de Janeiro,True
+484,2024-01-03 00:18:00,CLI156,Alimentos,2679.29,Cartão de Crédito,Entregue,4,Belo Horizonte,False
+485,2024-01-03 00:24:00,CLI138,Moda,4686.2,Pix,Cancelado,5,Porto Alegre,False
+486,2024-01-03 00:30:00,CLI208,Moda,244.75,Pix,Entregue,5,Salvador,False
+487,2024-01-03 00:36:00,CLI280,Beleza,654.44,Cartão de Crédito,Entregue,5,São Paulo,False
+488,2024-01-03 00:42:00,CLI141,Casa e Decoração,2288.39,Cartão de Crédito,Entregue,4,Rio de Janeiro,False
+489,2024-01-03 00:48:00,CLI285,Eletrônicos,4672.68,Cartão de Crédito,Entregue,4,Porto Alegre,False
+490,2024-01-03 00:54:00,CLI322,Beleza,1614.97,Pix,Entregue,4,Porto Alegre,False
+491,2024-01-03 01:00:00,CLI221,Moda,2560.81,Cartão de Crédito,Entregue,5,São Paulo,False
+492,2024-01-03 01:06:00,CLI232,Beleza,255.79,Pix,Entregue,5,Porto Alegre,False
+493,2024-01-03 01:12:00,CLI262,Casa e Decoração,784.3,Cartão de Crédito,Entregue,3,Porto Alegre,False
+494,2024-01-03 01:18:00,CLI314,Moda,4933.82,Pix,Entregue,4,Porto Alegre,False
+495,2024-01-03 01:24:00,CLI320,Eletrônicos,4827.34,Cartão de Crédito,Em Trânsito,5,Rio de Janeiro,True
+496,2024-01-03 01:30:00,CLI334,Moda,74.45,Cartão de Crédito,Entregue,5,São Paulo,False
+497,2024-01-03 01:36:00,CLI245,Moda,4761.47,Cartão de Crédito,Cancelado,5,Porto Alegre,False
+498,2024-01-03 01:42:00,CLI338,Alimentos,3213.64,Pix,Entregue,5,Porto Alegre,False
+499,2024-01-03 01:48:00,CLI175,Moda,4346.2,Cartão de Crédito,Em Trânsito,4,Rio de Janeiro,False
+500,2024-01-03 01:54:00,CLI108,Eletrônicos,2300.96,Cartão de Crédito,Entregue,5,São Paulo,False
