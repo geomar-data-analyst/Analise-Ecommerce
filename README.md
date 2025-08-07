@@ -1,0 +1,48 @@
+# Analise-Ecommerce
+# 🛒 Projeto E-commerce - Análise de Dados
+
+Este projeto tem como objetivo explorar e analisar dados de transações de uma plataforma de e-commerce, utilizando o dataset `ecommerce.csv`. Através de técnicas de análise exploratória, visualização e estatística, buscamos entender o comportamento dos clientes, desempenho de vendas e eficiência logística.
+
+---
+
+## 📁 Estrutura do Dataset
+
+O arquivo `ecommerce.csv` contém registros de compras realizadas por clientes. Cada linha representa uma transação com os seguintes campos:
+
+| Coluna              | Tipo de Dado   | Descrição                                                                 |
+|---------------------|----------------|---------------------------------------------------------------------------|
+| `ID_Transacao`      | Numérico       | Identificador único da transação.                                         |
+| `Data_Compra`       | Temporal       | Data e hora da compra.                                                    |
+| `ID_Cliente`        | Categórico     | Identificador do cliente.                                                 |
+| `Categoria_Produto` | Categórico     | Categoria do produto comprado (ex: "Eletrônicos", "Moda", "Alimentos").   |
+| `Valor_Total`       | Numérico       | Valor total da compra em Reais (R$).                                      |
+| `Método_Pagamento`  | Categórico     | Método de pagamento utilizado (ex: "Cartão de Crédito", "Pix", "Boleto"). |
+| `Status_Entrega`    | Categórico     | Status da entrega (ex: "Entregue", "Cancelado", "Em Trânsito").           |
+| `Avaliacao_Produto` | Numérico       | Avaliação do produto (escala de 1 a 5).                                   |
+| `Cidade`            | Categórico     | Cidade de destino da entrega.                                             |
+| `Desconto_Aplicado` | Booleano       | Indica se houve desconto na compra.                                       |
+
+---
+
+## 📊 Análises Realizadas
+
+- **Vendas por categoria de produto**
+- **Faturamento total e ticket médio**
+- **Avaliações médias por categoria**
+- **Métodos de pagamento mais utilizados**
+- **Status de entrega e taxa de cancelamento**
+- **Impacto de descontos nas vendas**
+- **Distribuição geográfica das entregas**
+
+---
+
+## 🧰 Tecnologias Utilizadas
+
+- Python 3.x
+- Pandas
+- Matplotlib / Seaborn
+- Jupyter Notebook
+- Locale (para formatação monetária)
+
+---
+
