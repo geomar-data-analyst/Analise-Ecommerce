@@ -1,3 +1,56 @@
+# Ecommerce-Analysis
+# 🛒 Ecommerce Project - Data Analysis
+
+This project aims to explore and analyze transaction data from an e-commerce platform, using the `ecommerce.csv` dataset. Through exploratory analysis, visualization, and statistical techniques, we seek to understand customer behavior, sales performance, and logistics efficiency.
+
+---
+
+## 📁 Dataset Structure
+
+The `ecommerce.csv` file contains records of purchases made by customers. Each row represents a transaction with the following fields:
+
+| Column | Data Type | Description |
+|---------------------|----------------|--------------------------------------------------------------------------|
+| `Transaction_ID` | Numeric | Unique transaction identifier. |
+| `Purchase_Date` | Temporal | Date and time of purchase. |
+| `Customer_ID` | Categorical | Customer identifier. |
+| `Product_Category` | Categorical | Category of the purchased product (e.g., "Electronics", "Fashion", "Food"). |
+| `Total_Value` | Numeric | Total purchase amount in Brazilian Reais (R$). |
+| `Payment_Method` | Categorical | Payment method used (e.g., "Credit Card", "Pix", "Boleto"). |
+| `Delivery_Status` | Categorical | Delivery status (e.g., "Delivered", "Canceled", "In Transit"). |
+| `Product_Rating` | Numeric | Product rating (scale of 1 to 5). |
+| `City` | Categorical | Delivery destination city. |
+| `Discount_Applied` | Boolean | Indicates whether a discount was applied to the purchase. |
+
+---
+
+## 📊 Analyses Performed
+
+- **Sales by product category**
+- **Total revenue and average ticket**
+- **Average ratings by category**
+- **Most used payment methods**
+- **Delivery status and cancellation rate**
+- **Impact of discounts on sales**
+- **Geographic distribution of deliveries**
+
+---
+
+## 🧰 Technologies Used
+
+- Python 3.x
+- Pandas
+- Matplotlib / Seaborn
+- Jupyter Notebook
+- Locale (for currency formatting)
+
+---
+
+
+
+
+
+
 # Analise-Ecommerce
 # 🛒 Projeto E-commerce - Análise de Dados
 
